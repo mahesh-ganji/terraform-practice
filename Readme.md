@@ -7,13 +7,13 @@ Topics Covered
 
 ✅ Terraform Blocks
 
-terraform
-provider
-resource
-data
-locals
-variable
-output
+* terraform
+* provider
+* resource
+* data
+* locals
+* variable
+* output
 
 ✅ Variables
 
@@ -21,14 +21,14 @@ output
 
 ✅ Provisioners
 
-Local Provisioner
-Remote Provisioner
+* Local Provisioner
+* Remote Provisioner
 
 ✅ Iteration & Loops
 
-count
-for_each
-Dynamic Nested Blocks
+* count
+* for_each
+* Dynamic Nested Blocks
 
 ✅ Terraform Functions
 
@@ -36,5 +36,5 @@ Dynamic Nested Blocks
 
 ✅ Terraform Modules
 
-Building reusable infrastructure components
-Module design and implementation
+* Building reusable infrastructure components
+* Module design and implementation
